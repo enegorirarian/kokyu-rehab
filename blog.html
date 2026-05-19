@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ブログ | Kokyu Rehab</title>
+  <meta name="description" content="呼吸リハビリに関する専門的な記事一覧。呼吸法・肺疾患・在宅ケアなど幅広いテーマで発信しています。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <header>
+    <nav class="container">
+      <a href="index.html" class="nav-logo">
+        <span>🫁</span> Kokyu Rehab
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html" class="active">ブログ</a></li>
+        <li><a href="about.html">プロフィール</a></li>
+        <li><a href="index.html#contact" class="nav-cta">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ページヒーロー -->
+  <div class="page-hero">
+    <div class="container">
+      <h1>ブログ・記事一覧</h1>
+      <p>呼吸リハビリに関する専門知識をわかりやすくお届けします</p>
+    </div>
+  </div>
+
+  <!-- 記事一覧 -->
+  <section style="background: var(--color-bg);">
+    <div class="container">
+
+      <!-- フィルター -->
+      <div class="blog-filter">
+        <button class="filter-btn active" data-filter="all">すべて</button>
+        <button class="filter-btn" data-filter="breathing">呼吸法</button>
+        <button class="filter-btn" data-filter="disease">疾患別</button>
+        <button class="filter-btn" data-filter="exercise">運動療法</button>
+        <button class="filter-btn" data-filter="daily">日常ケア</button>
+      </div>
+
+      <!-- 記事グリッド -->
+      <div class="blog-full-grid" id="blog-grid">
+
+        <article class="blog-card" data-category="breathing">
+          <div class="blog-card-img">🫁</div>
+          <div class="blog-card-body">
+            <span class="blog-tag">呼吸法</span>
+            <h3>腹式呼吸とは？正しいやり方と効果を専門家が解説</h3>
+            <p>呼吸リハビリの基本となる腹式呼吸。その仕組みから実践方法まで丁寧に解説します。</p>
+            <div class="blog-meta">2026年5月19日</div>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="disease">
+          <div class="blog-card-img">🏥</div>
+          <div class="blog-card-body">
+            <span class="blog-tag">COPD</span>
+            <h3>COPDリハビリの基礎：在宅でできる運動療法ガイド</h3>
+            <p>慢性閉塞性肺疾患（COPD）患者さんが自宅でできるリハビリプログラムを紹介します。</p>
+            <div class="blog-meta">2026年5月15日</div>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="daily">
+          <div class="blog-card-img">💤</div>
+          <div class="blog-card-body">
+            <span class="blog-tag">睡眠</span>
+            <h3>睡眠時無呼吸症候群と呼吸リハビリの関係</h3>
+            <p>睡眠中の呼吸問題と日中のQOLへの影響、リハビリによる改善アプローチを解説します。</p>
+            <div class="blog-meta">2026年5月10日</div>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="exercise">
+          <div class="blog-card-img">🏃</div>
+          <div class="blog-card-body">
+            <span class="blog-tag">運動療法</span>
+            <h3>6分間歩行テストの意義と呼吸リハビリへの活用</h3>
+            <p>呼吸リハビリの評価指標として広く使われる6分間歩行テストの解説と臨床での活用法。</p>
+            <div class="blog-meta">2026年5月5日</div>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="breathing">
+          <div class="blog-card-img">🌬️</div>
+          <div class="blog-card-body">
+            <span class="blog-tag">呼吸法</span>
+            <h3>口すぼめ呼吸のやり方：COPDの息切れ改善に効果的</h3>
+            <p>口すぼめ呼吸は気道内圧を高め、呼吸効率を改善します。正しい方法を動画なしで解説。</p>
+            <div class="blog-meta">2026年4月28日</div>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="disease">
+          <div class="blog-card-img">🫀</div>
+          <div class="blog-card-body">
+            <span class="blog-tag">心疾患</span>
+            <h3>心不全患者の呼吸リハビリ：安全な強度設定のポイント</h3>
+            <p>心不全合併例での呼吸リハビリは慎重な強度管理が必要。医療者向けの実践的なポイントを解説。</p>
+            <div class="blog-meta">2026年4月20日</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Kokyu Rehab. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
